@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MogaBridge</string>
+    <string name="ime_name">MogaBridge Controller</string>
+    <string name="ime_panel_title">MogaBridge</string>
+    <string name="ime_panel_hint">Left stick = WASD, right = IJKL, face = ZXCV.\nKeep MogaBridge connected in Game mode.</string>
+    <string name="ime_open_app">Open MogaBridge</string>
+    <string name="ime_enable">Enable MogaBridge keyboard</string>
+    <string name="ime_select">Select MogaBridge as input method</string>
+</resources>

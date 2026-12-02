@@ -1,0 +1,33 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+/.vscode/
+/.idea/
+# Local agent / IDE aids — do not ship
+.cursor/
+
+# Dev-only helpers / captures (not for public tree)
+scripts/reset-to-single-commit.sh
+collect_debug.sh
+push_logs.sh
+install_jadx.sh
+moga_project_blueprint.md
+logo-tmp.png
+logcat*.log
+btsnoop.log
+*.jks
+*.keystore
+keystore.properties
+docs/
