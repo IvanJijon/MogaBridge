@@ -23,6 +23,12 @@ The controller will **not** show up as a normal paired gamepad in system Bluetoo
 3. If the PowerA LED is **off**, press PowerA once so it **blinks blue** (wake / discoverable). You do **not** need to hold it the whole time.
 4. Wait until the badge shows **Game mode** and the on-screen pad lights up when you press buttons.
 
+<p align="center">
+  <img src="screenshots/01-connection.jpg" alt="Connecting to the MOGA Pocket" width="320">
+  &nbsp;
+  <img src="screenshots/02-game-mode.jpg" alt="Game mode — MOGA active" width="320">
+</p>
+
 **Tips**
 
 - Keep the app in Recents while you play — swiping it away stops the Bluetooth session on purpose.
@@ -40,6 +46,12 @@ In **System config**:
 2. Tap **Select MogaBridge input method** → choose **MogaBridge Controller**.  
    Status dot should turn **green** / “Selected”.
 
+<p align="center">
+  <img src="screenshots/03-method-input.jpg" alt="Choose MogaBridge Controller as input method" width="320">
+  &nbsp;
+  <img src="screenshots/04-input-method-selected.jpg" alt="IME enabled and selected — both status dots green" width="320">
+</p>
+
 Leave that IME selected while you use an emulator or any app that should receive keys.
 
 ### 3. Pick a control layout profile
@@ -52,6 +64,10 @@ Leave that IME selected while you use an emulator or any app that should receive
 | **Letters** | Smoke-test in Search/Notes (types visible characters) |
 
 Change profiles anytime on the main screen; the choice is saved as your **default** for next launch, and the IME picks up the new map immediately.
+
+<p align="center">
+  <img src="screenshots/05-profiles-and-tester.jpg" alt="Control layout profiles and controller tester" width="320">
+</p>
 
 ### 4. Use with an emulator
 
