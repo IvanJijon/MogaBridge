@@ -2,6 +2,8 @@
 
 Bring a **MOGA Pocket** (Mode A) back to life on modern Android — a small fight against programmed obsolescence, no root required.
 
+**Independent project — not affiliated with, endorsed by, or connected to PowerA, MOGA, or their partners.** “MOGA” / “PowerA” name the hardware only.
+
 ---
 
 ## User guide
@@ -78,7 +80,7 @@ The **Controller tester** section in MogaBridge still shows live presses so you 
 
 ## Why this exists
 
-PowerA abandoned the old Pivot / Mode A host story. Working Pocket hardware was headed for e-waste (**programmed obsolescence**). MogaBridge is an independently written modern-Android host so owners can keep using the pads they already have.
+PowerA abandoned the old Pivot / Mode A host story. Working Pocket hardware was headed for e-waste (**programmed obsolescence**). MogaBridge is an independently written modern-Android host so owners can keep using the pads they already have — unofficial and not affiliated with PowerA/MOGA.
 
 **Hardware:** I developed and tested this with a **MOGA Pocket** only. Other Mode A controllers may work; I can’t test them myself. Issues, PRs, and “I tried model X” reports are very welcome.
 
