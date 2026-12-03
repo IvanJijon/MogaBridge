@@ -1,4 +1,8 @@
-# <img src="logo.png" alt="" width="48" height="48" align="absmiddle"> MogaBridge
+# MogaBridge
+
+<p align="center">
+  <img src="logo.png" alt="MogaBridge logo" width="160">
+</p>
 
 Bring a **MOGA Pocket** (Mode A) back to life on modern Android — a small fight against programmed obsolescence, no root required.
 
