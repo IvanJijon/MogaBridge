@@ -8,6 +8,10 @@ Bring a **MOGA Pocket** (Mode A) back to life on modern Android — a small figh
 
 **Independent project — not affiliated with, endorsed by, or connected to PowerA, MOGA, or their partners.** “MOGA” / “PowerA” name the hardware only.
 
+If this tool saved you time, I don’t accept personal donations — please consider supporting anti-racism work in Europe instead:
+
+[![Donate to ENAR](https://img.shields.io/badge/Donate-ENAR-black?style=for-the-badge)](https://www.enar-eu.org/donate/)
+
 ---
 
 ## Install
@@ -86,7 +90,14 @@ Then try it with an emulator — keep MogaBridge in Recents, pick **Gamepad** or
 
 PowerA abandoned the old Mode A host story. MogaBridge is an independently written host so owned Pocket hardware stays useful.
 
-Tested on a **MOGA Pocket** only. Other Mode A pads may work — reports welcome.
+Tested on a **MOGA Pocket** only. Other Mode A pads may work — reports welcome (**Pro**, **Pro Power**, **Hero Power** on the **A** switch; Pocket is Mode A–only). Later PowerA HID-only pads (e.g. XP5-X Plus, XP-Ultra) are out of scope.
+
+### Why Mode A still helps Pro & Hero
+
+Those models also have **Mode B** (standard HID), but people still use Mode A hosts because:
+
+- **Triggers** — on some Android/Windows setups, Mode B maps L2/R2 oddly (e.g. gas/brake), so games ignore them; Mode A exposes triggers cleanly.
+- **Pairing / lag** — Mode B on these older pads often pairs poorly or feels laggy on newer Android; Mode A’s RFCOMM stream tends to stay solid (commonly noted on r/EmulationOnAndroid).
 
 Built with inspiration from the Mode A community ([MogaSerial](https://github.com/Zel-os/MogaSerial), [moga-uinput](https://github.com/jakobend/moga-uinput), [esp32_moga](https://github.com/sensboston/esp32_moga), [sensboston/MOGA](https://github.com/sensboston/MOGA), and classic Pivot-era hosts). Original code — not a redistributed proprietary host.
 
