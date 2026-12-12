@@ -99,7 +99,7 @@ Those models also have **Mode B** (standard HID), but people still use Mode A ho
 - **Triggers:** on some Android/Windows setups, Mode B maps L2/R2 oddly (e.g. gas/brake), so games ignore them; Mode A exposes triggers cleanly.
 - **Pairing / lag:** Mode B on these older pads often pairs poorly or feels laggy on newer Android; Mode A’s RFCOMM stream tends to stay solid (commonly noted on r/EmulationOnAndroid).
 
-Built with inspiration from the Mode A community ([MogaSerial](https://github.com/Zel-os/MogaSerial), [moga-uinput](https://github.com/jakobend/moga-uinput), [esp32_moga](https://github.com/sensboston/esp32_moga), [sensboston/MOGA](https://github.com/sensboston/MOGA), and classic Pivot-era hosts). Original code; not a redistributed proprietary host.
+Built with inspiration from the Mode A community ([MogaSerial](https://github.com/Zel-os/MogaSerial), [moga-uinput](https://github.com/jakobend/moga-uinput), [esp32_moga](https://github.com/sensboston/esp32_moga), [sensboston/MOGA](https://github.com/sensboston/MOGA)). Original code; not a redistributed proprietary host.
 
 ---
 
