@@ -115,4 +115,6 @@ MogaBridge is **[free software](https://www.gnu.org/philosophy/free-sw.en.html)*
 
 It is also **[kopimi](https://www.kopimi.com/)**; please copy, share, fork, and keep old pads alive.
 
+Built with help from [Cursor](https://cursor.com/) as an AI coding assistant.
+
 Contributions via issues/PRs are welcome.
