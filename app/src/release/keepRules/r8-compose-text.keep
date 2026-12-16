@@ -1,7 +1,6 @@
+# Kept for when release optimization is turned back on.
 # Workaround for R8 wide-register VerifyError in androidx.compose.material3.TextKt
-# (issuetracker 573664753). Without this, release APKs can crash on first Text
-# composition — including Android 16 / HyperOS. Fixed in R8 ≥ 9.5.28; keep rules
-# remain safe while AGP may still ship an older R8.
+# (issuetracker 573664753). Fixed in R8 ≥ 9.5.28; still safe as belt-and-suspenders.
 -keepclasseswithmembers class androidx.** {
   @androidx.compose.runtime.Composable <methods>;
 }

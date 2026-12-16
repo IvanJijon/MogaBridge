@@ -21,8 +21,8 @@ android {
         applicationId = "io.github.ivanjijon.mogabridge"
         minSdk = 26
         targetSdk = 37
-        versionCode = 2
-        versionName = "1.0.1"
+        versionCode = 3
+        versionName = "1.0.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -43,9 +43,11 @@ android {
             if (keystorePropertiesFile.exists()) {
                 signingConfig = signingConfigs.getByName("release")
             }
+            // Off for now: R8 full optimize of androidx/kotlin caused launch crashes
+            // (Material3 Text VerifyError; kotlin.collections IllegalAccessError on IME setup).
+            // Re-enable later with a fixed R8 (≥ 9.5.28) and without kotlin.** in scope.
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                enable = false
             }
         }
     }
