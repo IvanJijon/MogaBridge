@@ -10,6 +10,7 @@ import android.content.Intent
 import android.content.IntentFilter
 import android.os.Build
 import android.util.Log
+import androidx.core.content.ContextCompat
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -173,7 +174,14 @@ class MogaLink(
             addAction(BluetoothAdapter.ACTION_DISCOVERY_FINISHED)
             addAction(BluetoothDevice.ACTION_BOND_STATE_CHANGED)
         }
-        appContext.registerReceiver(discoveryReceiver, filter)
+        // Android 14+ / HyperOS require an export flag for context-registered receivers
+        // when targetSdk ≥ 34. NOT_EXPORTED is fine — the system still delivers BT broadcasts.
+        ContextCompat.registerReceiver(
+            appContext,
+            discoveryReceiver,
+            filter,
+            ContextCompat.RECEIVER_NOT_EXPORTED,
+        )
         receiverRegistered = true
     }
 
