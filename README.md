@@ -36,9 +36,12 @@ Mode A talks over RFCOMM; the pad will **not** appear as a normal system gamepad
 
 ## 1. Connect
 
-1. Open **MogaBridge** and grant Bluetooth if asked.
-2. Turn on the PowerA controller; LED should **blink blue** (pairing mode).
-3. Wait for **Game mode** and live button feedback on screen.
+1. Turn on the PowerA controller; LED should **blink blue** (pairing mode).
+2. In the phone’s **system Bluetooth settings**, find the controller and **pair** it (first time on that phone).
+3. Open **MogaBridge** and grant Bluetooth if asked.
+4. Wait for **Game mode** and live button feedback on screen.
+
+On a new phone the app stays on “Looking for MOGA…” until the pad is paired in system Settings; after that it goes straight to connecting.
 
 <p align="center">
   <img src="screenshots/01-connection.jpg" alt="Connecting to the MOGA Pocket" width="320">
